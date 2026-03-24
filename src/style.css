@@ -1,0 +1,9 @@
+body{margin:0;font-family:Arial;text-align:center;background:linear-gradient(135deg,#D9A7AF,#90A9CD,#7FC6CC);}
+button{padding:12px;border-radius:15px;margin:5px;border:none;}
+.card{background:white;padding:15px;margin:10px;border-radius:15px;}
+.node{width:80px;height:80px;background:#58cc02;border-radius:50%;margin:20px auto;box-shadow:0 6px #3a8f00;}
+.avatar{font-size:60px;margin:20px;}
+.grid{display:flex;justify-content:center;}
+.scroll{max-height:300px;overflow:auto;}
+.topbar{padding:10px;font-weight:bold;}
+.gate{display:flex;flex-direction:column;justify-content:center;align-items:center;height:100vh;}
