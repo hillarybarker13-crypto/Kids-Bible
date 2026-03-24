@@ -1,7 +1,7 @@
 {
-  "name": "sparkle-path-ultimate-final",
+  "name": "sparkle-path-premium",
   "private": true,
-  "version": "10.0.0",
+  "version": "13.0.0",
   "scripts": {
     "dev": "vite"
   },
